@@ -28,13 +28,11 @@
 ## Tech Stack:
 
 <p align="center">
-    <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="kubernetes" width="54" height="54" />
-    <img src="https://skillicons.dev/icons?i=docker,githubactions,git,go,python,ts" />
+    <img src="https://skillicons.dev/icons?i=kubernetes,aws,gcp,docker,grafana,githubactions,go" />
 </p>
 
 <p align="center">
-    <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="react" width="54" height="54" />
-    <img src="https://skillicons.dev/icons?i=nextjs,bootstrap,django,flask,firebase,supabase,mongodb,mysql,postgres,sqlite" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,django,flask,firebase,supabase,mongodb,mysql,postgres" />
 </p>
 
 <br />
